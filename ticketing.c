@@ -8,7 +8,7 @@
 
 // 2. DATA TEMPLATES (STRUCTURES)
 typedef struct {
-    char busName[50];       // Restored original string sizes
+    char busName[50];   
     char route[50];
     char terminal[50];
     char departureTime[10];
@@ -19,7 +19,7 @@ typedef struct {
 
 typedef struct {
     int ticketNumber;
-    char passengerName[50]; // Restored original string sizes
+    char passengerName[50]; 
     char passengerPhone[15];
     char busName[50];
     char route[50];
@@ -27,7 +27,7 @@ typedef struct {
     float pricePaid;
 } Ticket;
 
-// 3. GLOBAL DATA STORAGE (Removed 'extern' so it builds perfectly inside Coding C)
+// 3. GLOBAL DATA STORAGE 
 Bus buses[MAX_BUSES];
 int busCount = 0;
 Ticket tickets[MAX_TICKETS];
@@ -105,7 +105,7 @@ void bookTicket() {
     selectedBus->availableSeats--; 
     ticketCount++; 
 
-    // Print operational receipt
+    // Printing final ticket
     printf("\n=============================================\n");
     printf("         TICKET RESERVED SUCCESSFULLY        \n");
     printf("=============================================\n");
